@@ -12,8 +12,8 @@
 	
 3) Pulling (master can also be replaced by the name of your branch)
 
-	git checkout master
-	git pull origin master 
+	* git checkout master
+	* git pull origin master 
 	
 4) Pushing
 

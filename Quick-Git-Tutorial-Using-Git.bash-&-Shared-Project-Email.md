@@ -19,8 +19,8 @@
 	git commit -m “Comment here”
 	git push origin branchName 
 
-We created a test email to use:
-	thebeststudentproject@gmail.copm
+We created a test email to use (thanks to Emily):
+	thebeststudentproject@gmail.com
 	B357student
 
 Thanks to Matthew for the help!

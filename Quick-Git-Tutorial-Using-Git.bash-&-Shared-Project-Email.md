@@ -1,14 +1,14 @@
 1) Log into git bash
 
-	git config --global user.name insertUserNameHere
+* git config --global user.name insertUserNameHere
 	
-git config --global user.email insertEmailHere
+* git config --global user.email insertEmailHere
 
  2) Cloning git, pasting it on to your directory
 	
-	git clone https://github.com/acm-projects/beststudent.git
+* git clone https://github.com/acm-projects/beststudent.git
 	
-cd beststudent
+* cd beststudent
 	
 3) Pulling (master can also be replaced by the name of your branch)
 
@@ -23,9 +23,9 @@ cd beststudent
 
 We created a test email to use (thanks to Emily):
 	
-thebeststudentproject@gmail.com
+Email: thebeststudentproject@gmail.com
 	
-B357student
+Password: B357student
 
 Use it with Firebase to see our app's data: https://console.firebase.google.com/
 

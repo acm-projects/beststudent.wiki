@@ -22,5 +22,6 @@
 We created a test email to use (thanks to Emily):
 	thebeststudentproject@gmail.com
 	B357student
+Use it with Firebase to see our app's data: https://console.firebase.google.com/
 
 Thanks to Matthew for the help!

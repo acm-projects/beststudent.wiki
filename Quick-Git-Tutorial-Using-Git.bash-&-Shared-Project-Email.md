@@ -17,15 +17,15 @@
 	
 4) Pushing
 
-	git add --all
-	git commit -m “Comment here”
-	git push origin branchName 
+	* git add --all
+	* git commit -m “Comment here”
+	* git push origin branchName 
 
 We created a test email to use (thanks to Emily):
 	
-Email: thebeststudentproject@gmail.com
+* Email: thebeststudentproject@gmail.com
 	
-Password: B357student
+* Password: B357student
 
 Use it with Firebase to see our app's data: https://console.firebase.google.com/
 

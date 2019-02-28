@@ -10,10 +10,10 @@
 	
 * cd beststudent
 	
-3) Pulling (master can also be replaced by the name of your branch)
+3) Pulling 
 
-	* git checkout master
-	* git pull origin master 
+	* git checkout branchName
+	* git pull origin branchName 
 	
 4) Pushing
 

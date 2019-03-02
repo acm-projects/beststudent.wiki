@@ -15,10 +15,14 @@
 	* git checkout branchName
 	* git pull origin branchName 
 	
-4) Pushing
+4) Pushing a New Branch
 
-	* git add --all
-	* git commit -m “Comment here”
+	* git checkout -b newBranchName
+        * git push -u origin newBranchName
+	* git commit --m "comment here"
+
+5) Pushing an Exisiting branch
+
 	* git push origin branchName 
 
 We created a test email to use (thanks to Emily):

@@ -1,0 +1,1 @@
+https://developer.android.com/guide/topics/providers/calendar-provider.html#manifest
